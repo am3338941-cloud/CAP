@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capsula del tiempo</title>
+    <link rel="icon" href="spi.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poetsen+One&display=swap" rel="stylesheet">
+    <style>
+        *{
+            margin: 0%;
+        }
+        header{
+            justify-content: space-around;
+            display: flex;
+            background: #93c493;
+            background: linear-gradient(0deg,rgba(147, 196, 147, 1) 0%, rgba(202, 232, 188, 1) 100%);
+            width: 100vw;
+            height: auto;
+            position: fixed;
+            padding: 7px;
+        }
+        a{
+            margin-top: 1.5vh;
+            text-decoration: none;
+            color: black;
+            font-size: 20px;
+            font-family: "Cinzel", serif;
+            font-weight: 500;
+        }
+        a:hover{
+            color: #558454  ;
+            background-color: rgb(161, 196, 140);
+            height: 20px;
+        }
+        h1{
+            font-size: 60px;
+            line-height: 6vw;
+            font-family: "Poetsen One", sans-serif;
+            
+            text-align: center;
+        }
+        .s1{
+          background-image: url('verde.jpg');
+          height: 100vh;
+          background-size: cover;
+          background-repeat: no-repeat;
+          background-attachment: fixed;
+          
+        }
+        .a1{
+          width: 50vw;
+          height: 50vh;
+          margin-left: 10vw;
+          margin-top: 7vh;
+          background:#8bb37b;
+          background: linear-gradient(90deg,rgba(139, 179, 123, 1) 0%, rgba(182, 232, 165, 1) 50%, rgba(139, 179, 123, 1) 100%);
+          justify-content: flex-start;
+          gap: 6vw;
+          display: flex;
+          flex-wrap: nowrap;
+          overflow: auto;
+          text-align: center;
+          padding: 5vh 6vw 5vh 6vw;
+          box-sizing: border-box;
+          border-radius: 25px;
+
+          font-size: 3.4vh;
+          text-align: center;
+        }
+        .s2{
+          background-image: url('verde2.jpg');
+          height: 100vh;
+          background-size: cover;
+          background-repeat: no-repeat;
+          background-attachment: fixed;
+          
+        }
+        .a2{
+          width: 50vw;
+          height: 50vh;
+          margin-left: 10vw;
+          margin-top: 7vh;
+          background:#8bb37b;
+          background: linear-gradient(90deg,rgba(139, 179, 123, 1) 0%, rgba(182, 232, 165, 1) 50%, rgba(139, 179, 123, 1) 100%);
+          justify-content: flex-start;
+          gap: 6vw;
+          display: flex;
+          flex-wrap: nowrap;
+          overflow: auto;
+          text-align: center;
+          padding: 5vh 6vw 5vh 6vw;
+          box-sizing: border-box;
+          border-radius: 25px;
+
+          font-size: 3.4vh;
+          text-align: center;
+        }
+        .s3{
+          background-image: url('verde.jpg');
+          height: 100vh;
+          background-size: cover;
+          background-repeat: no-repeat;
+          background-attachment: fixed;
+          
+        }
+        .a3{
+          width: 50vw;
+          height: 50vh;
+          margin-left: 10vw;
+          margin-top: 7vh;
+          background:#8bb37b;
+          background: linear-gradient(90deg,rgba(139, 179, 123, 1) 0%, rgba(182, 232, 165, 1) 50%, rgba(139, 179, 123, 1) 100%);
+          justify-content: flex-start;
+          gap: 6vw;
+          display: flex;
+          flex-wrap: nowrap;
+          overflow: auto;
+          text-align: center;
+          padding: 5vh 6vw 5vh 6vw;
+          box-sizing: border-box;
+          border-radius: 25px;
+
+          font-size: 3.4vh;
+          text-align: center;
+        }
+        .s4{
+            background-image: url('verde2.jpg');
+            height: 100vh;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+          
+          
+        }
+        .a4{
+          width: 50vw;
+          height: 50vh;
+          margin-left: 10vw;
+          margin-top: 7vh;
+          background:#8bb37b;
+          background: linear-gradient(90deg,rgba(139, 179, 123, 1) 0%, rgba(182, 232, 165, 1) 50%, rgba(139, 179, 123, 1) 100%);
+          justify-content: flex-start;
+          gap: 6vw;
+          display: flex;
+          flex-wrap: nowrap;
+          overflow: auto;
+          text-align: center;
+          padding: 5vh 6vw 5vh 6vw;
+          box-sizing: border-box;
+          border-radius: 25px;
+
+          font-size: 3.4vh;
+          text-align: center;
+        }
+        .s5{
+            background-image: url('verde5.jpg');
+            height: 100vh;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+          
+        }
+        .a5{
+          width: 80vw;
+          height: 50vh;
+          margin-left: 10vw;
+          margin-top: 8vh;
+          background:#8bb37b;
+          background: linear-gradient(90deg,rgba(139, 179, 123, 1) 0%, rgba(182, 232, 165, 1) 50%, rgba(139, 179, 123, 1) 100%);
+          justify-content: flex-start;
+          gap: 6vw;
+          display: flex;
+          flex-wrap: nowrap;
+          overflow: auto;
+          text-align: center;
+          padding: 5vh 6vw 5vh 6vw;
+          box-sizing: border-box;
+          border-radius: 25px;
+          font-size: 3.4vh;
+          text-align: center;
+        }
+        .s6{
+            background-image: url('verde.jpg');
+            height: 100vh;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+          
+        }
+        button{
+          width: 500px;
+          height: 50px;
+          background: #b3e2b2;
+          border-color: #b3e2b2;
+          font-size: 20px;
+          font-family: "Cinzel", serif;
+          font-weight: 500;
+          margin-top: 7vh;
+        }
+        img{
+            height: 60vh;
+            width: 50vh;
+            margin-top: -55vh;
+            margin-left: 150vh;
+            border-radius: 15%;
+        }
+        input{
+           display: flex;
+           align-items: flex-end;
+           width: 65vw;
+           height: 20vh;
+           background: #d4efdf ;
+           border-color:  #d4efdf;
+           margin-top: 3vh;
+           border-radius: 20px;
+           margin-left: 1vw;
+           font-size: 1.2em;
+           position: relative;
+           z-index: 1;
+        }     
+        p{
+            font-size: 40px;
+            line-height: 6vw;
+            font-family: "Poetsen One", sans-serif;
+            
+            text-align: center;
+        }
+        .inpu{
+            width: 50vw;
+          height: 20vh;
+          margin-left: 10vw;
+          margin-top: 8vh;
+          background:#8bb37b;
+          background: linear-gradient(90deg,rgba(139, 179, 123, 1) 0%, rgba(182, 232, 165, 1) 50%, rgba(139, 179, 123, 1) 100%);
+          justify-content: flex-start;
+          gap: 6vw;
+          display: flex;
+          flex-wrap: nowrap;
+          overflow: auto;
+          text-align: center;
+          padding: 5vh 6vw 5vh 6vw;
+          box-sizing: border-box;
+          border-radius: 25px;
+          font-size: 3.4vh;
+          text-align: center;
+        }
+    </style>
+    <header>
+    <a href= #1>Autobiografía</a>
+    <a href= #2>Metas y sueños</a>
+    <a href= #3>Momentos importantes</a>
+    <a href= #4>Cultura actual</a>
+    <a href= #5>Carta al futuro</a>
+    <a href= #6>Galería de imagenes</a>
+    </header>
+</head>
+<body>
+    <main>
+        <section id="1" class="s1">
+            <br>
+            <br>
+            <br>
+            <br>
+            <h1>Autobiografía</h1>
+             <article class="a1">
+                 Mi nombre es Andrea Mondragón Salazar, tengo 16 años nací el 10 de noviembre de 2008, en Toluca 
+                 Estado de México, vivo con mis padres Jose Antonio, Pamela y mis dos hermanas Sarahi y Jocelyn.
+                 Actualmente estoy estudianto la preparatoria en el CECyTEM plantel Zinacantepec, voy en quinto 
+                 semestre y estoy en la carrera de técnico en programación, mi estadía en la prepa ha sido muy 
+                 agradable, si hay varias complicaciones debido a tiempo y tareas pero todo ha sido bueno, 
+                 en estos momentos estoy por empezar a realizar mi servicio social y estoy muy nerviosa por lo que viene.
+             </article>
+             <img src="yo.jpg" class="img">
+        </section>
+        <section id="2" class="s2">
+            <br>
+            <br>
+            <br>
+            <br>
+            <h1>Metas y sueños</h1>
+            <article class="a2">
+                He tenido muchos sueños y metas, dentro de ellas estan terminar la prepa y posteriormente obtener 
+                un título, tener un trabajo que me de un buen sustento económico, me gustaría viajar a diversas
+                partes del mundo, aprender a hablar por completo inglés, italiano y francés al igual que uno de 
+                mis sueños es aprender a tocar varios instrumentos como lo es guitarra (tanto eléctrica como acústica),
+                violín, piano y batería.
+            </article>
+            <img src="instru.jpg" class="img">
+        </section>
+        <section id="3" class="s3">
+            <br>
+            <br>
+            <br>
+            <br>
+            <h1>Momentos importantes</h1>
+            <article class="a3">
+                Durante mi vida he pasado por muchas cosas y momentos importantes como lo son haber obtenido el 
+                mejor promedio final en la secundaria, mi fiesta de quince años la cual ha sido una experiencia 
+                muy linda, cuando entregué mi proyecto final que fue una página de la cual me sentí muy orgullosa,
+                haber pasado por varios momentos dificiles y salir adelante, al igual que la vez que aprendí mi primera 
+                canción en bajo.
+            </article>
+            <img src="ba.jpg" class="img">
+        </section>
+        <section id="4" class="s4">
+            <br>
+            <br>
+            <br>
+            <br>
+            <h1>Cultura actual</h1>
+            <article class="a4">
+                Mi cultura es muy variada mis gustos en música son muy diversos pero los generos que más me gustan 
+                es el rock y el pop, mis bandas favoritas es Maneskin, Guns and roses, The beatles y Morat,  mi serie 
+                favorita es The Umbrella Academy y en cuanto a películas mis favoritas son las de romance y acción, 
+                en especial me gusta la de Spider-Man y El libro de la vida.
+            </article>
+            <img src="ban.jpg" class="img">
+        </section>
+        <section id="5" class="s5">
+            <br>
+            <br>
+            <br>
+            <br>
+            <h1>Carta al futuro</h1>
+            <article class="a5">
+             <form onsubmit="guardarCarta(); return false;">
+            <input type="text" id="mensaje" placeholder="Escribe tu carta al futuro">
+            <button type="submit">Guardar para el futuro</button>
+             </form>
+            </article>
+             <p id="contador"></p>
+        </section>
+           
+        <section id="6" class="s6">
+            <br>
+            <br>
+            <br>
+            <br>
+            <h1>Galería de imágenes</h1>
+            <input class="inpu" type="file" id="input-imagenes" accept="image/*" multiple>
+            <div id="galeria"></div>
+            <script src="script.js"></script>
+        </section>
+         
+    </main>
+</body>
+</html>
